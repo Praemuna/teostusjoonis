@@ -714,7 +714,6 @@ function LoginPage() {
       <p>Ligipääs on ainult kutsutud kasutajatele.</p>
       <form onSubmit={submit}>
         <label>Kasutajanimi või e-post<input type="text" value={identifier} autoComplete="username" required
-          placeholder="Näiteks adrian"
           onChange={(event) => setIdentifier(event.target.value)} /></label>
         <label>Parool<input type="password" value={password} autoComplete="current-password" required
           onChange={(event) => setPassword(event.target.value)} /></label>
